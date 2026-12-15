@@ -59,6 +59,8 @@ During BGA rework or reballing (removing a component, cleaning pads, applying ne
 
 BGAlytix streams isolated electrical, thermal, and startup telemetry from the Board Under Test (DUT) to an explainable AI backend and renders real-time diagnostics on a mobile Digital Twin.
 
+> See the full 6-layer engineering architecture diagram and data flow legend in [docs/architecture.md](docs/architecture.md).
+
 ```mermaid
 flowchart LR
     DUT["Board Under Test (DUT)<br/>& Signal Conditioning"] -->|"Isolated Sensing Probes"| DAQ["Edge DAQ Layer<br/>(ESP32 Firmware)"]
